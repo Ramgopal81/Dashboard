@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+</head>
+<body style="font-family: Arial, sans-serif; text-align: center; margin-top: 50px;">
+
+    <h1>Dashboard</h1>
+
+    <button onclick="document.getElementById('dashboardFrame').style.display='block'; this.style.display='none';"
+            style="padding: 10px 20px; font-size: 16px; cursor: pointer;">
+        View Dashboard
+    </button>
+
+    <div style="margin-top: 20px;">
+        <iframe 
+            id="dashboardFrame"
+            title="Power BI Report"
+            width="1140" 
+            height="541.25" 
+            src="https://app.powerbi.com/view?r=eyJrIjoiOTMwYTZhMGEtMDIwMy00NTNjLTgyZWYtNDQ3YzcyODkyMjdjIiwidCI6ImVkNDVjYWM1LTYzMDYtNDE5ZC1iMTg2LWFkOTgwMGE5NWI2OSJ9&pageName=b5c205ffd34c6db10904" 
+            frameborder="0" 
+            allowFullScreen="true"
+            style="display:none;">
+        </iframe>
+    </div>
+
+</body>
+</html>
